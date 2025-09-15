@@ -9,4 +9,6 @@ add_executable(sem3_lab1 main.c
         src/task3.c
         include/task3.h
         include/task1.h
-        include/task2.h)
+        include/task2.h
+        include/task4.h
+        src/task4.c)
