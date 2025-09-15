@@ -3,5 +3,6 @@ project(sem3_lab1)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(sem3_lab1 main.cpp
-        task1.c)
+add_executable(sem3_lab1 main.c
+        task1.c
+        task2.c)
