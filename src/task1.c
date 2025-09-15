@@ -1,4 +1,8 @@
+#pragma once
+
 #include <stdio.h>
+#include "../include/task1.h"
+
 
 int task1(int argc, char **argv) {
     FILE *file;

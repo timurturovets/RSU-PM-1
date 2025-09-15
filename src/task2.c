@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <time.h>
+#include "../include/task2.h"
 
 #define MAX_USERS 100
 #define MAX_LOGIN_LEN 7
